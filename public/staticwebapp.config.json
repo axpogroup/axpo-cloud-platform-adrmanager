@@ -2,6 +2,9 @@
     "platform": {
         "apiRuntime": "node:20"
     },
+    "forwardingGateway": {
+        "allowedForwardedHosts": ["acpadr.axpo.app"]
+    },
     "auth": {
         "identityProviders": {
             "azureActiveDirectory": {
